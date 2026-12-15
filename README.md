@@ -1,22 +1,24 @@
 # Remote MCP Server on Cloudflare
 
-Let's get a remote MCP server up-and-running on Cloudflare Workers complete with OAuth login!
+A small, deployable example of a remote Model Context Protocol (MCP) server
+running on Cloudflare Workers, complete with OAuth login. It is based on
+Cloudflare's remote MCP server template and kept here as a standalone
+reference you can clone, run locally, connect to MCP clients such as
+Claude Desktop (via `mcp-remote`) or the MCP Inspector, and deploy to
+your own Cloudflare account.
 
 ## Develop locally
 
 ```bash
-# clone the repository
-git clone https://github.com/cloudflare/ai.git
-# Or if using ssh:
-# git clone git@github.com:cloudflare/ai.git
+# clone this repository
+git clone https://github.com/Richardsun85/remote-mcp-server.git
+cd remote-mcp-server
 
 # install dependencies
-cd ai
-# Note: using pnpm instead of just "npm"
-pnpm install
+npm install
 
 # run locally
-npx nx dev remote-mcp-server
+npm run dev
 ```
 
 You should be able to open [`http://localhost:8787/`](http://localhost:8787/) in your browser
